@@ -1,0 +1,24 @@
+{
+  "name": "legal-24-nums",
+  "version": "0.2.0",
+  "description": "一个能够统计出指定范围数字内的所有能够通过加减乘除计算得到24点的组合的程序 (A tool that can count all combinations of numbers within a specified range that can be calculated to 24 using addition, subtraction, multiplication, and division.)",
+  "main": "lib.js",
+  "bin": {
+    "legal-24-nums": "./main.js"
+  },
+  "type": "module",
+  "scripts": {
+    "start": "node main.js",
+    "benchmark": "node benchmark.js",
+    "run-benchmark": "node run-benchmark.js"
+  },
+  "keywords": ["24", "game", "math"],
+  "author": "coderjs54",
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^12.0.0"
+  },
+  "devDependencies": {
+    "benchmark": "^2.1.4"
+  }
+}
